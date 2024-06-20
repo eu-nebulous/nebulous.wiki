@@ -14,4 +14,4 @@ Infrastructure metrics include network latency, CPU usage, RAM, etc… This kind
 
 Application specific metrics are tightly coupled with the application goal. For instance, for an application component that exposes a REST interface these might include  the time to process a request, the number of requests per second, etc… These metrics must be provided by the application itself (implemented in its code). However, NebulOuS offers the application developer the documentation and toolkit to ease the collection of this kind of metrics.
 
-To simplify the deployment and management of IoT data processing pipelines across the cloud computing continuum, NebulOuS offers a mechanism for defining such pipelines leveraging NebulOuS optimization capabilities.
+Besides service-oriented applications, NebulOuS offers specialized mechanisms for handling IoT data processing pipelines, workflows and serverless functions.
