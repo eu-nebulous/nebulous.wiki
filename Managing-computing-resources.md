@@ -76,3 +76,54 @@ You must fill the following fields:
     *   ![image](https://github.com/eu-nebulous/nebulous/assets/172278014/a37ebfea-6c1a-4f64-817f-021544cf1109)
 *   _In SSH Credentials section_
     *   Username (e.g.: ubuntu), Key Pair Name and Key Private Key, you can define them in the &quot;Key pair&quot; section of your AWS account
+
+
+
+## Managing edge resources
+### Prerequisites
+
+*   _Hardware: A minimum of 2vpcu&#39;s and 2GB of RAM is advised, although the component could possibly run with even less resources._
+*   _Networking: The component can be run either through appropriate port-forwarding (and no use of a public IP) or through a combination of public IP and a public port. There is no dependency on a specific port._
+*   Software: The component is dockerized, therefore it should be supported on any host that supports Docker containers
+
+### Onboarding process
+
+_Describe the onboarding process with captures of the UI_
+
+The Resource discovery server component is responsible to organize the registration of edge devices and Bring-your-own-nodes (BYONs). It presents a web user interface allowing the registration of a new device, and the visualization of its state. It communicates with the EMS which facilitates the registration process, and reports on the status of each device as its registration progresses.
+
+The Onboarding process first requires the user of the Resource discovery mechanism to login. Assuming that the resource discovery pod is forwarded to localhost:8080\*, the default credentials to login are admin/admin1. Once login is successful, the user is introduced to the following screen:
+
+<img class="op-uc-image op-uc-image_inline" style="width:802px;" src="/api/v3/attachments/1803/content">
+
+From this point, the user should click on &#39;Registration requests&#39;. When clicking on this menu item, the user will be presented with the following screen (it can be observed that the menu appearing in the home screen is minimized on the top right - it is clickable as well)
+
+<img class="op-uc-image op-uc-image_inline" style="width:763px;" src="/api/v3/attachments/1804/content">
+
+Now, the user should click on the green &#39;plus&#39; button, which will bring him/her to the following screen:
+
+<img class="op-uc-image op-uc-image_inline" style="width:762px;" src="/api/v3/attachments/1805/content">
+
+The device id and the device name can be filled in using any alphanumeric characters, including slashes/underscores, as long as they are unique (and not the same between themselves).
+
+Fields should be completed with data which is relevant to the device being registered. As of now, only login using username/password is supported. Therefore, the SSH `Public Key` field need not be filled in - the same applies to the `Additional Info` field. Also, the `Device Owner` should now always only be &#39;admin&#39;.
+
+Once all necessary information is completed, the green diskette icon in the center of the screen should be clicked. A message in the screen will notify us that a registration request has been created. From the minimized home screen menu on the top right we click on the deep blue button corresponding to the registration requests status list, and we will be introduced with the following screen:
+
+<img class="op-uc-image op-uc-image_inline" style="width:736px;" src="/api/v3/attachments/1806/content">
+
+The first &#39;Status&#39; assigned to a registration request is &#39;NEW REQUEST&#39;, which is quickly superseded by the &#39;DATA\_COLLECTION\_REQUESTED&#39; status. This involves collecting basic information related to the capabilities of the device. Once this is over, the following screen is presented:<img class="op-uc-image op-uc-image_inline" style="width:743px;" src="/api/v3/attachments/1807/content">
+
+Then, the blue &#39;thumbs-up&#39; button must be manually pressed.
+
+<img class="op-uc-image op-uc-image_inline" style="width:731px;" src="/api/v3/attachments/1808/content">
+
+Again, the blue &#39;thumbs-up&#39; button must be manually pressed.
+
+<img class="op-uc-image op-uc-image_inline" style="width:733px;" src="/api/v3/attachments/1809/content">
+
+The final status before the completion of registration is the &#39;ONBOARDING\_REQUESTED&#39;. During this, important ems utilities are installed on the device. Once this is over, the device registration request will disappear from this list, but the device should be visible either by clicking on the green button of the top-right of the screen (Device Management).
+
+<img class="op-uc-image op-uc-image_inline" style="width:745px;" src="/api/v3/attachments/1810/content">
+
+_\*For example, this could be achieved with this command: \`kubectl -n nebulous-cd port-forward pod/nebulous-resource-manager-6c8755f5f7-44trl   8080:nebulous-resource-manager:80\`_
