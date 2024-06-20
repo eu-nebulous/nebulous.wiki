@@ -2,13 +2,13 @@
 
 NebulOuS supports two cloud providers: OpenStack and AWS. Below you will find the details on how to register accounts for these cloud providers in NebulOuS so it can deploy applications using them.
 
-# OpenStack
+## OpenStack
 
 _TBC_
 
-# AWS
+## AWS
 
-## Before you start
+### Before you start
 
 NebulOuS can only instantiate machines on AWS that fulfill the following conditions:
 
