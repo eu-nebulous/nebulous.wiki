@@ -1,0 +1,1 @@
+The subsections describe how to register computing resources in NebulOuS and use it to deploy applications
