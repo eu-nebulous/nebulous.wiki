@@ -37,7 +37,10 @@ HostKeyAlgorithms=+ssh-rsa,ssh-rsa-cert-v01@openssh.com
 1.3- from the running instance save the image following this manual:   
            [https://docs.aws.amazon.com/toolkit-for-visual-studio/latest/user-guide/tkv-create-ami-from-instance.html](https://docs.aws.amazon.com/toolkit-for-visual-studio/latest/user-guide/tkv-create-ami-from-instance.html)  
 2- Either at the creation step or after the image is created, add the tag to the AMI:   
-<img class="op-uc-image op-uc-image_inline" src="/api/v3/attachments/1637/content">
+
+![image](https://github.com/eu-nebulous/nebulous/assets/172278014/56093121-5a17-453b-8ae8-2b20dd813e03)
+
+
 
 Please note that if the image should be present in different regions, then it can be copied from one region to another following this manual:   
 [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/CopyingAMIs.html#ami-copy-steps](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/CopyingAMIs.html#ami-copy-steps)
@@ -50,15 +53,16 @@ This version of NebulOuS requires that the cloud provider has all ports open. Ma
 
 Step 1: On the mNebulOuS UI, go to the &quot;Resources&quot; section
 
-<img class="op-uc-image op-uc-image_inline" style="width:161px;" src="/api/v3/attachments/1741/content">
+![image](https://github.com/eu-nebulous/nebulous/assets/172278014/677a1558-ff14-42be-949a-d507a77d6b52)
+
 
 Step 2: Click the &quot;ADD RESOURCE&quot; button
 
-<img class="op-uc-image op-uc-image_inline" src="/api/v3/attachments/1740/content">
+![image](https://github.com/eu-nebulous/nebulous/assets/172278014/62d68804-735c-42c8-81ee-2aaa4ccd4481)
 
 Step 3: Fill in the resource registration form
 
-<img class="op-uc-image op-uc-image_inline" style="width:850px;" src="/api/v3/attachments/1743/content">
+![image](https://github.com/eu-nebulous/nebulous/assets/172278014/287e4e8e-ce32-48c7-b725-ff917ce8ed7d)
 
 You must fill the following fields:
 
@@ -67,8 +71,8 @@ You must fill the following fields:
 *   _In General section_:
     *   add Security Group from your aws account (in EC2 Dashboard you can find default security groups or you can create your own)
 *   In credentials section
-    *   Provide a value for Username and Secret. To obtain these value, go to the section &quot;Access keys&quot; in the &quot;Security credentials&quot; tab of AWS panel. Click &quot;Create access key&quot; on AWS panel to generate a new key, copy its Access key ID (to be used as &quot;Key Pair Name&quot; in NebulOuS) and download the private key (to be used as &quot;Key private key&quot; in NebulOuS)
-    *   <img class="op-uc-image op-uc-image_inline" style="width:996px;" src="/api/v3/attachments/1704/content">
-    *   <img class="op-uc-image op-uc-image_inline" style="width:1001px;" src="/api/v3/attachments/1705/content">
+    *   Provide a value for Username and Secret. To obtain these value, go to the section &quot;Access keys&quot; in the &quot;Security credentials&quot; tab of AWS panel. Click &quot;Create access key&quot; on AWS panel to generate a new key, copy its Access key ID (to be used as &quot;Key Pair Name&quot; in NebulOuS) and download the private key (to be used as &quot;Key private key&quot; in NebulOuS)  
+    *   ![image](https://github.com/eu-nebulous/nebulous/assets/172278014/2a4c030b-dfb9-4e5a-aa4d-cf0868a722e8)
+    *   ![image](https://github.com/eu-nebulous/nebulous/assets/172278014/a37ebfea-6c1a-4f64-817f-021544cf1109)
 *   _In SSH Credentials section_
     *   Username (e.g.: ubuntu), Key Pair Name and Key Private Key, you can define them in the &quot;Key pair&quot; section of your AWS account
