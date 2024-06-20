@@ -1,4 +1,4 @@
-# Introduction
+# Managing cloud providers
 
 NebulOuS supports two cloud providers: OpenStack and AWS. Below you will find the details on how to register accounts for these cloud providers in NebulOuS so it can deploy applications using them.
 
