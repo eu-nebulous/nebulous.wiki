@@ -46,16 +46,15 @@ You must fill the following fields:
     *   ![image](https://github.com/eu-nebulous/nebulous/assets/172278014/a37ebfea-6c1a-4f64-817f-021544cf1109)
 *   _In SSH Credentials section_
     *   Username (e.g.: ubuntu), Key Pair Name and Key Private Key, you can define them in the &quot;Key pair&quot; section of your AWS account
-## Managing edge resources
-
 # Managing edge resources
-# Prerequisites
+
+## Prerequisites
 
 *   _Hardware: A minimum of 2vpcu&#39;s and 2GB of RAM is advised, although the component could possibly run with even less resources._
 *   _Networking: The component can be run either through appropriate port-forwarding (and no use of a public IP) or through a combination of public IP and a public port. There is no dependency on a specific port._
 *   Software: The component is dockerized, therefore it should be supported on any host that supports Docker containers
 
-# Onboarding process
+## Onboarding process
 
 _Describe the onboarding process with captures of the UI_
 
