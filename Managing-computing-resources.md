@@ -28,7 +28,7 @@ Please note that if the image should be present in different regions, then it ca
 [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/CopyingAMIs.html#ami-copy-steps](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/CopyingAMIs.html#ami-copy-steps)
 **Security groups and open ports**
 This version of NebulOuS requires that the cloud provider has all ports open. Make sure that you have a security group with rules that allow inbound and outbound traffic on all ports.
-## Registering AWS account:
+### Registering AWS account:
 Step 1: On the mNebulOuS UI, go to the &quot;Resources&quot; section
 ![image](https://github.com/eu-nebulous/nebulous/assets/172278014/677a1558-ff14-42be-949a-d507a77d6b52)
 Step 2: Click the &quot;ADD RESOURCE&quot; button
