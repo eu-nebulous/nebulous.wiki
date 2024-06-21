@@ -64,7 +64,6 @@ The Onboarding process first requires the user of the Resource discovery mechani
 
 ![image](https://github.com/eu-nebulous/nebulous/assets/172278014/24c03fdf-5b45-4b5a-80f4-5e972a2d0292)
 
-
 From this point, the user should click on &#39;Registration requests&#39;. When clicking on this menu item, the user will be presented with the following screen (it can be observed that the menu appearing in the home screen is minimized on the top right - it is clickable as well)
 
 ![image](https://github.com/eu-nebulous/nebulous/assets/172278014/e96ff0de-4ef1-4ace-b7c9-01a43d4ba9f6)
