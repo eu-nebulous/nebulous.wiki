@@ -14,6 +14,6 @@ NebulOuS manages two main resource categories:
 
 To use NebulOuS resource management, administrators must register their resources:
 
-- **[Managing Cloud Providers](2.1-Managing-cloud-providers.md)**: Register and configure OpenStack and AWS cloud accounts.
+- **[Managing Cloud Providers](https://github.com/eu-nebulous/nebulous/wiki/2.1-Managing-cloud-providers.md)**: Register and configure OpenStack and AWS cloud accounts.
 
-- **[Managing Edge Resources](2.2-Managing-edge-resources.md)**: Onboard edge devices and BYONs through the Resource Discovery Server.
+- **[Managing Edge Resources](https://github.com/eu-nebulous/nebulous/wiki/2.2-Managing-edge-resources.md)**: Onboard edge devices and BYONs through the Resource Discovery Server.
