@@ -20,6 +20,7 @@ Besides service-oriented applications, NebulOuS offers specialized mechanisms fo
 
 ## Architecture overview
 
+<img width="1034" height="384" alt="image" src="https://github.com/user-attachments/assets/7d9059a4-bba3-4ca7-9dbb-969c405840e1" />
 
 
 NebulOuS operates through two connected environments, a Control Plane Cluster, which provides global management and orchestration and the Application Clusters, created on demand to host user applications across cloud, fog, and edge resources. Both environments rely on Kubernetes technologies and cooperate through the NebulOuS messaging middleware.
